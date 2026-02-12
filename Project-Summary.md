@@ -1,5 +1,3 @@
-# EasyQA — Project Summary
-
 ## Overview
 
 EasyQA is a lightweight, manual-focused test management system designed to replace spreadsheet-based QA workflows for individual QA professionals or very small teams.
